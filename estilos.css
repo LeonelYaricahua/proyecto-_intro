@@ -1,0 +1,35 @@
+body {
+  font-family: sans-serif;
+  max-width: 640px;
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+video {
+  display: none;
+}
+
+video, canvas {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 10px;
+  background: #111;
+}
+
+#estado {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.bien {
+  background: #d4edda;
+  color: #155724;
+}
+
+.mal {
+  background: #f8d7da;
+  color: #721c24;
+}
