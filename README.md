@@ -1,0 +1,1 @@
+Agregar detector de postura
